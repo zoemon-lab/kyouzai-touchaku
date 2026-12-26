@@ -1,0 +1,27 @@
+{
+  "name": "キョウザイトウチャク｜教材の発注と到着の管理",
+  "short_name": "キョウザイトウチャク",
+  "description": "新学期の教科書・ドリル・教具の到着を、必要な数・注文した数・届いた数・配った数で管理します。在籍の人数に予備を足して必要数を自動計算し、足りない物と使い始める日に間に合わない物を先頭に出します。届いた箱の検品、学級への配布、足りない分の問い",
+  "id": "/kyouzai-touchaku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4d7c0f",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
